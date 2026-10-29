@@ -73,7 +73,8 @@
 
 #define AID_PACKAGE_INFO  1027
 
-
+#define LIMITLESS_ADDON "R1.0"
+#define SDCARDFS_VERSION LIMITLESS_ADDON
 /*
  * Permissions are handled by our permission function.
  * We don't want anyone who happens to look at our inode value to prematurely
